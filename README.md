@@ -103,17 +103,17 @@ Open-Meteo's free endpoint is for non-commercial use under its provider terms. T
 
 See [.env.example](.env.example). Main options:
 
-| Variable           | Default          | Purpose                                                 |
-| ------------------ | ---------------- | ------------------------------------------------------- |
+| Variable           | Default          | Purpose                                                          |
+| ------------------ | ---------------- | ---------------------------------------------------------------- |
 | HOST / PORT        | 127.0.0.1 / 8765 | Local listener; production defaults to 0.0.0.0 and platform PORT |
-| DATA_DIR           | .data            | SQLite, original reports and local OCR cache            |
-| COOKIE_SECURE      | false            | Secure cookies are enabled automatically in production  |
-| TRUST_PROXY        | unset            | Production trusts one hosting proxy for HTTPS/origin checks |
-| ALLOW_REGISTRATION | true             | Allow new company accounts                              |
-| ALLOW_DEMO         | true             | Allow synthetic example workspaces                      |
-| MAX_UPLOAD_MB      | 25               | Upload size limit                                       |
-| ENABLE_OCR         | true             | Local English OCR; downloads language data on first use |
-| OCR_LANG_PATH      | unset            | Optional trusted local Tesseract language-data location |
+| DATA_DIR           | .data            | SQLite, original reports and local OCR cache                     |
+| COOKIE_SECURE      | false            | Secure cookies are enabled automatically in production           |
+| TRUST_PROXY        | unset            | Production trusts one hosting proxy for HTTPS/origin checks      |
+| ALLOW_REGISTRATION | true             | Allow new company accounts                                       |
+| ALLOW_DEMO         | true             | Allow synthetic example workspaces                               |
+| MAX_UPLOAD_MB      | 25               | Upload size limit                                                |
+| ENABLE_OCR         | true             | Local English OCR; downloads language data on first use          |
+| OCR_LANG_PATH      | unset            | Optional trusted local Tesseract language-data location          |
 
 PDF ingestion is bounded to 500 pages; OCR is bounded to 20 scanned pages per processing job. Pages still requiring OCR are flagged. Complex layouts, charts, handwriting and other languages can require manual correction. OCR does not silently invent missing content.
 

@@ -18,10 +18,10 @@ services:
       - key: DATA_DIR
         value: /var/data
       - key: COOKIE_SECURE
-        value: "true"
+        value: 'true'
       - key: TRUST_PROXY
-        value: "true"
+        value: 'true'
       - key: ALLOW_DEMO
-        value: "true"
+        value: 'true'
       - key: ALLOW_REGISTRATION
-        value: "true"
+        value: 'true'
